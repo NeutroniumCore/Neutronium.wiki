@@ -10,4 +10,4 @@ Once this is done, events are listened on the C# and javascript side and update 
 
 You need to dispose the binding to remove all the events listening.
 
-![](https://github.com/David-Desmaisons/MVVM-for-awesomium/blob/master/MVVMCG.png)
+![](https://github.com/David-Desmaisons/MVVM.CEF.Glue/blob/master/MVVMCG.png)

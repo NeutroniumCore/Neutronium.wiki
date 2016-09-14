@@ -13,7 +13,7 @@ This way you can bind your viewmodel to your HTLM UI in two lines of C# code.
 
 Moreover knockoutjs extensibility allows you to bind to virtualy any HTLM component!
 
-![](https://github.com/David-Desmaisons/MVVM.CEF.Glue/blob/master/MVVM.CEFGlue.png)
+![](https://github.com/David-Desmaisons/MVVM.CEF.Glue/blob/master/Architecture.png)
 
 
   MVVM.CEF.Glue is made of 3 main components (it is notable the two first can be used without the third):

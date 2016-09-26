@@ -1,13 +1,84 @@
-#Basic
-    
-ko_extension.js includes a [custom binding provider](http://www.knockmeout.net/2013/06/knockout-debugging-strategies-plugin.html) written by Ryan Niemeyer that will caugth binding exceptions and log them to the console.
+## 1. Interactive Debug
+
+### To activate Debug mode for HTLMLWindow or HTMLViewControl set IsDebug as true
+
+In debug mode, 3 buttons will be displayed:
+
+![debug buttons](https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/DebugButtons.png)
 
 
-This allows better debugging and also ensure that one broken binding will not break all the binding of a given View.
+### _Inspect_ will open chromium javascript debug windows
+![inspect](https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/DebugInspect.png)
 
-#Tools for HTLMLWindow and HTMLViewControl
 
-## IsDebug property
-If set to true, HTLMLWindow will display 2 buttons: 
-* "ko-debug" opens/closes a window to display the ViewModel (made using minor tweeks to [the bookmarklet by James Smith](https://github.com/jmeas/knockout-view)- basically making it work for Chromium 18).
-* "Open browser" open our favorite browser at http://127.0.0.1:8080/ enabling debug of the javascript session in a browser.
+
+### _Inspect VM_ will a javascript framework specific window to display information about the binding:
+![InspectVM](https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/DebugInspectVM.png)
+
+
+### _About_ will open a windows displaying information about Neutronium configuration:
+![About](https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/About.png)
+
+
+## 2. Trace 
+
+By default, Neutronium will use the trace listener to log events. 
+Neutronium will log binding errors as well as console.log message from the HTML session. 
+
+If you need to use a different logger to output the Neutronium events you can implement your own IWebSessionLogger:
+
+
+```C#
+    public interface IWebSessionLogger
+    {
+        /// <summary>
+        /// called for debug logging
+        /// </summary>
+        void Debug(Func<string> information);
+
+        /// <summary>
+        /// called for debug logging
+        /// </summary>
+        void Debug(string information);
+
+        /// <summary>
+        /// called for information logging
+        /// </summary>
+        void Info(string information);
+
+        /// <summary>
+        /// called for information logging 
+        /// </summary>
+        void Info(Func<string> information);
+
+        /// <summary>
+        /// called on critical event 
+        /// </summary>
+        void Error(string information);
+
+        /// <summary>
+        /// called on critical event 
+        /// </summary>
+        void Error(Func<string> information);
+
+        /// <summary>
+        /// called on each consolo log called by browser 
+        /// </summary>
+        void LogBrowser(ConsoleMessageArgs iInformation, Uri url);
+
+        /// <summary>
+        /// called in case of browser critical error
+        /// </summary>
+        void WebBrowserError(Exception exception, Action cancel);
+    }
+```
+
+And then setting Neutronium Engine session logger:
+
+```C#
+var myLogger = new MyLogger();
+HTMLEngineFactory.Engine.WebSessionLogger = myLogger;
+
+```
+
+

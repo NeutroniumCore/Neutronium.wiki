@@ -1,6 +1,3 @@
-# Neutronium supported scenarios:
-
-
 ## Basic features
 
  * All CLR types are supported by Neutronium:

@@ -54,15 +54,15 @@ _For command:_
         -use the custom execute binding to bind only Execute:
            <button data-bind="execute: ChangeSkill">Click me</button>
 
-# [knockout Binding and knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Vue)
+## [knockout Binding and knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Vue)
 
-# [Vue Binding Vue knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Knouckout)
+## [Vue Binding Vue knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Knouckout)
 
-# [Features](https://github.com/David-Desmaisons/Neutronium/wiki/Features)
+## [Features](https://github.com/David-Desmaisons/Neutronium/wiki/Features)
 
-# [Debugging](https://github.com/David-Desmaisons/Neutronium/wiki/Debug)
+## [Debugging](https://github.com/David-Desmaisons/Neutronium/wiki/Debug)
 
-# [Navigation API](https://github.com/David-DesmaisonsNeutronium/wiki/Navigation)
+## [Navigation API](https://github.com/David-DesmaisonsNeutronium/wiki/Navigation)
 
 # [How it works](https://github.com/David-Desmaisons/Neutronium/wiki/How-it-works)
 

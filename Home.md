@@ -27,44 +27,21 @@ The HTMLViewControl will load local "View\MainView.html" HTML file and use the c
 
 ## To bind to the ViewModel in HTML
 
-Add the following code in your HTLM:
-
-`<script src="js/knockout.js" type="text/javascript"></script>`
-
-`<script src="js/Ko_Extension.js" type="text/javascript"></script>`
-
-Both javascript files are part of this project (you can update the knockout file to more recent version if you want - current version 3.1.0)
+HTML view files will treat DataContext ViewModel as 
 
 
-Then use [knockoutjs](http://knockoutjs.com/index.html) data-bind syntax to bind to the viewmodel.
 
-_For property:_
+### [knockout Binding and knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Vue)
 
-          <span data-bind="text: Name">
+### [Vue Binding Vue knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Knouckout)
 
-_For Nested property:_
+### [Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Features)
 
-          <span data-bind="text: Child().Name">
+### [Debugging](https://github.com/David-Desmaisons/Neutronium/wiki/Debug)
 
-_For command:_
+### [Navigation API](https://github.com/David-DesmaisonsNeutronium/wiki/Navigation)
 
-         -use the custom command binding to bind Execute and CanExecute:
-           <button data-bind="command: ChangeSkill">Click me</button>
-
-        -use the custom execute binding to bind only Execute:
-           <button data-bind="execute: ChangeSkill">Click me</button>
-
-## [knockout Binding and knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Vue)
-
-## [Vue Binding Vue knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Knouckout)
-
-## [Features](https://github.com/David-Desmaisons/Neutronium/wiki/Features)
-
-## [Debugging](https://github.com/David-Desmaisons/Neutronium/wiki/Debug)
-
-## [Navigation API](https://github.com/David-DesmaisonsNeutronium/wiki/Navigation)
-
-# [How it works](https://github.com/David-Desmaisons/Neutronium/wiki/How-it-works)
+### [How it works](https://github.com/David-Desmaisons/Neutronium/wiki/How-it-works)
 
 
          

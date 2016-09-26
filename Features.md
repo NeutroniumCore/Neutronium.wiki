@@ -1,4 +1,4 @@
-# Neutronium supports many scenarios:
+# Neutronium supported scenarios:
 
 
 ## Basic features

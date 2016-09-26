@@ -27,13 +27,42 @@ The HTMLViewControl will load local "View\MainView.html" HTML file and use the c
 
 ## To bind to the ViewModel in HTML
 
-HTML view files will treat DataContext ViewModel as 
+HTML view files treats DataContext ViewModel as the current javascript ViewModel. For example, a valid HTML view using vue would be:
+
+```HTML
+<!doctype html>
+<html>
+	<head>
+		<title>Vue.js Example</title>
+	</head>
+	<body>
+		<input type="text" v-model="Name" placeholder="First name" >
+		<ul>
+			<li v-for="skill in Skills">
+				<span>{{skill.Type}}:{{skill.Name}}</span>
+				<button @click="RemoveSkill.Execute(skill)">Remove skill</button>
+			</li>
+		</ul>
+		<div>
+			<h2>{{Name}}</h2>
+			<h2>{{LastName}}</h2>
+		</div>
+	</body>
+</html>
+```
+ 
+
+Please see [Knockout](https://github.com/David-Desmaisons/Neutronium/wiki/Knouckout) and [Vue](https://github.com/David-Desmaisons/Neutronium/wiki/Vue) binding sections for more details.
 
 
+## Example
 
-### [knockout Binding and knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Vue)
+Folder example of the Neutronium solution contains application examples.
 
-### [Vue Binding Vue knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Knouckout)
+
+### [knockout Binding and knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Knouckout)
+
+### [Vue Binding Vue knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Vue)
 
 ### [Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Binding in Depth)
 

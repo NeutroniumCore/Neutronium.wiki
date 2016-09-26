@@ -35,7 +35,7 @@ HTML view files will treat DataContext ViewModel as
 
 ### [Vue Binding Vue knockout custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Knouckout)
 
-### [Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Features)
+### [Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Binding in Depth)
 
 ### [Debugging](https://github.com/David-Desmaisons/Neutronium/wiki/Debug)
 

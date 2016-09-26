@@ -1,28 +1,58 @@
-Welcome to the MVVM.CEF.Glue wiki!
+Welcome to the Neutronium wiki!
 
-## Why MVVM.CEF.Glue for MVVM.CEF.Glue?
+# Getting started
 
-[CEF](https://bitbucket.org/chromiumembedded/cef) and [CEFGlue](http://xilium.bitbucket.org/cefglue/) are a great framework that enable to host HTML UI engine in a C++ and C# application.
-If you want to use it as an UI for a native application, you will need a way to bind your application data to your html-CSS-javascript UI, dealing with complex threading and mapping constraints.
+The best way to start with Neutronium is to download template C# solution [from visual studio gallery](https://visualstudiogallery.msdn.microsoft.com/c7679997-e25b-4a79-a65f-30758fb756d8).
 
-What if you had a library that will do this binding for you and let you re-use 100% of ViewModel you wrote as "traditional" WPF ViewModel (that is : using the INotifyPropertyChanged, INotifyCollectionChanged, ICommand intefaces)?
+Template application will install nuget dependencies and scaffold a very simple solution including simple View HTML and View Model.
+
+![solution](https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/GetStarted/Solution.png)
+
+Neutronium applications are WPF application:
+* App sets-up Chromium initialization and deals with clean-up on closing application
+* MainWindow contains an unique UserControl: Neutronium HTMLViewControl
+```HTML
+<Grid>
+    <WPF:HTMLViewControl IsDebug="True" RelativeSource="View\MainView.html" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+</Grid>
+```
+RelativeSource reference path to HTML.
+
+**Important**: All files used by Neutronium such as HTML, CSS and javascript should be of type _Content_ with _Copy Always_ as copy to output property.
 
 
-MVVM for CEF(Glue) is such a library leveraging the possibility to inject C# code to javascript offered by CEFGlue and the power of [knockoutjs](http://knockoutjs.com/index.html) javascript MVVM library.
-This way you can bind your viewmodel to your HTLM UI in two lines of C# code.
+## Creating a binding
 
-Moreover knockoutjs extensibility allows you to bind to virtualy any HTLM component!
+The HTMLViewControl will load local "View\MainView.html" HTML file and use the corresponding DataContext as a ViewModel just as standard WPF.
 
-![](https://github.com/David-Desmaisons/MVVM.CEF.Glue/blob/master/Architecture.png)
+## To bind to the ViewModel in HTML
+
+Add the following code in your HTLM:
+
+`<script src="js/knockout.js" type="text/javascript"></script>`
+
+`<script src="js/Ko_Extension.js" type="text/javascript"></script>`
+
+Both javascript files are part of this project (you can update the knockout file to more recent version if you want - current version 3.1.0)
 
 
-  MVVM.CEF.Glue is made of 3 main components (it is notable the two first can be used without the third):
-         -The binding API that maps C# objects to javascript objects and manage synchronization between them using subscription to corresponding listeners.
-         -a few knockout custom binders that act as helpers to create HTML binding (such as the command binding to bind to an ICommand)
-         -Navigation API allows to associate local HTML file with viewmodel type in order to construct routing. This enables to build a complete application using MVVM.CEF.Glue. The navigation API allows to play javascript animation as transition beetween views using knockout binding. 
+Then use [knockoutjs](http://knockoutjs.com/index.html) data-bind syntax to bind to the viewmodel.
 
+_For property:_
 
-# [Getting started](https://github.com/David-Desmaisons/MVVM.CEF.Glue/wiki/Getting-Started)
+          <span data-bind="text: Name">
+
+_For Nested property:_
+
+          <span data-bind="text: Child().Name">
+
+_For command:_
+
+         -use the custom command binding to bind Execute and CanExecute:
+           <button data-bind="command: ChangeSkill">Click me</button>
+
+        -use the custom execute binding to bind only Execute:
+           <button data-bind="execute: ChangeSkill">Click me</button>
 
 # [Binding and knockout custom binders](https://github.com/David-Desmaisons/MVVM.CEF.Glue/wiki/Features)
 

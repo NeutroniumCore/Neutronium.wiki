@@ -52,7 +52,7 @@ HTML view files treats DataContext ViewModel as the current javascript ViewModel
 ```
  
 
-Please see [Knockout](https://github.com/David-Desmaisons/Neutronium/wiki/Knouckout) and [Vue](https://github.com/David-Desmaisons/Neutronium/wiki/Vue) binding sections for more details.
+Please see [Knockout](https://github.com/David-Desmaisons/Neutronium/wiki/Knouckout Binding ) and [Vue](https://github.com/David-Desmaisons/Neutronium/wiki/Vue Binding ) binding sections for more details.
 
 
 ## Example

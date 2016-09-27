@@ -59,9 +59,9 @@ Please see [Knockout](https://github.com/David-Desmaisons/Neutronium/wiki/Knouck
 
 Folder example of the Neutronium solution contains application examples.
 
-### [Vue Binding and custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Vue Binding )
+### [Vue Binding](https://github.com/David-Desmaisons/Neutronium/wiki/Vue Binding )
 
-### [knockout Binding and custom binders](https://github.com/David-Desmaisons/Neutronium/wiki/Knockout Binding )
+### [knockout Binding](https://github.com/David-Desmaisons/Neutronium/wiki/Knockout Binding )
 
 ### [Debugging](https://github.com/David-Desmaisons/Neutronium/wiki/Debug)
 

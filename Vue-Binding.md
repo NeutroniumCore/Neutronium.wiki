@@ -1,3 +1,5 @@
+See Complete Example: [Example.ChromiumFX.Vue.UI](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.ChromiumFX.Vue.UI)
+
 Given the following ViewModel:
 
 ```C#
@@ -15,13 +17,6 @@ public class Skill
 
 public class Person: ViewModelBase
 {
-	private string _LastName;
-	public string LastName
-	{
-		get { return _LastName; }
-		set { Set(ref _LastName, value, "LastName"); }
-	}
-
 	private string _Name;
 	public string Name
 	{
@@ -37,13 +32,14 @@ public class Person: ViewModelBase
 	}
 	   
 	public IList<Skill> Skills { get; private set; }
-
 	public ICommand RemoveSkill { get; private set; }
+ 	public ICommand AddSkill { get; private set; }
 	
 	public Person()
 	{
 		Skills = new ObservableCollection<Skill>();
 		RemoveSkill = new RelayCommand<Skill>(s=> this.Skills.Remove(s));
+		AddSkill = new RelayCommand(_ => this.Skills.Add(new Skill("Vue.js", "javascript"));
 	}	  
 }
 ```
@@ -63,7 +59,37 @@ public class Person: ViewModelBase
 <div v-for:"skill in Skills">{{skill.Name}}<\div>
 ```
 
-## Bind to a Command (simple option):
+## Bind to a Command:
 ```HTML
 <button @:click:"RemoveSkill.Execute(skill)"><\button>
 ```
+
+## Bind to a Command using built-in v-command:
+```HTML
+<button v-command:"AddSkill"><\button>
+```
+This will call Execute with null as parameter if CanExecute is true on button click.
+
+
+## Bind to a Command using built-in v-command with argument:
+```HTML
+<button v-command:"RemoveSkill" commandarg="skill"><\button>
+```
+This will call Execute with skill as parameter if CanExecute is true on button click.
+
+
+## Bind to a Command using built-in v-command on specific event:
+```HTML
+<button v-command.dbclick:"RemoveSkill" commandarg="skill"><\button>
+```
+This will call Execute with skill as parameter if CanExecute is true on button double click.
+
+
+## Using Built-in mixin
+Neutronium comes with some built-in plugins to simplify binding.
+They are not registered in the Vue instance, so you have to do this manually. To do so, set Vue._vmMixim to an array of mixins. These mixins will be applyed by Neutronium before creating the Vue instance:
+
+```javascript
+Vue._vmMixin =[myBinding, myBinding2];
+```
+ 

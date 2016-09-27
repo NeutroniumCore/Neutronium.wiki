@@ -1,3 +1,5 @@
+See complete example at: [Example.ChromiumFX.Ko.UI](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.ChromiumFX.Ko.UI)
+
 Given the following ViewModel:
 
 ```C#
@@ -15,13 +17,6 @@ public class Skill
 
 public class Person: ViewModelBase
 {
-	private string _LastName;
-	public string LastName
-	{
-		get { return _LastName; }
-		set { Set(ref _LastName, value, "LastName"); }
-	}
-
 	private string _Name;
 	public string Name
 	{
@@ -59,8 +54,23 @@ public class Person: ViewModelBase
 
 ## Bind to a Collection:
 ```HTML
-<div data-bind="foreach: Skills">
+<div data-bind="foreach: Skills()">
      <div ><span data-bind="text:Type"></span></div >
 </div>
 ```
+Note that you need the parathensis as arrays are mapped to observable value wich value is an obsrevable arrray.
+
+## Bind to a Command with custom binding :
+```HTML
+<button data-bind="command: $data.RemoveSkill"></button>
+```
+By default the comand will be called if CanExceute is true on click with element context as command argument.
+
+
+## Bind to a Command with custom binding :
+```HTML
+<button data-bind="command: $data.RemoveSkill"></button>
+```
+By default the comand will be called if CanExceute is true on click with element context as command argument.
+
 

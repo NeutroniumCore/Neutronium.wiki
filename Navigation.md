@@ -15,7 +15,15 @@ public interface INavigationBuilder
 }
 ```
 
-Once the routing is done, you can navigate from ViewModel to ViewModel using the INavigationSolver interface implementes by the HTMLWindow:
+Ex:
+```C#
+   var navigatorBuilder = myHTMLWindow.NavigationBuilder;
+   navigatorBuilder.Register<Vm1>("View\\index.html");
+   navigatorBuilder.Register<Vm2>("View\\index2.html");
+   navigatorBuilder.Register<Vm2>("View\\index3.html", "alternative");
+```
+ 
+Once the routing is done, you can navigate from ViewModel to ViewModel using the INavigationSolver interface implements by the HTMLWindow:
 
 ```C#
 public interface INavigationSolver : IDisposable
@@ -27,6 +35,20 @@ public interface INavigationSolver : IDisposable
 ```
 
 The NavigateAsync method will find the HTLM page associated with the viewModel using the INavigationBuilder resolution and apply a binding beetween the View and the ViewModel using the corresponding iMode. 
+
+
+Ex:
+```C#
+    //Navigate to View\index.html
+    await myHTMLWindow.NavigateAsync(vm);
+
+    //Navigate to View\index2.html
+    await myHTMLWindow.NavigateAsync(vm2);
+
+    //Navigate to View\index3.html
+    await myHTMLWindow.NavigateAsync(vm2, "alternative");
+```
+
 OnNavigate event is called everytime the ViewModel changes.
 If UseINavigable is set to true and the ViewModel implements the INavigable interface the Navigation setter is called during navigation allowing that a ViewModel knows the INavigationSolver and use it to navigate to another ViewModel.
 ```C#

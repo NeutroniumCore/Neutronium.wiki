@@ -12,13 +12,13 @@
 
 ## Binding support
 
-* Tracking of property changes is done via INotifyPropertyChanges interface. This way changes in the ViewModel are reflected in the HTML View.
+* Tracking of property changes is done via **_INotifyPropertyChanges_** interface. This way changes in the ViewModel are reflected in the HTML View.
 
-* Tracking of collection changes is supported listening INotifyCollectionChanges interface. This way, any collection implementing this interface will be updated in the view when changing. This provides native integration with ObservableCollection<T>.
+* Tracking of collection changes is supported listening **_INotifyCollectionChanges_** interface. This way, any collection implementing this interface will be updated in the view when changing. This provides native integration with ObservableCollection<T>.
 
 * Changes in HTML View are propagated to ViewModel using knockoutjs subscription or Vuejs watch (both property and collection). This allows you for example to have a collection binding to the selected items in the HTML view that will bind to your ViewModel collection.
 
-* ICommand are converted to javascript function so you can execute them using knockout or Vue.
+* **_ICommand_** are converted to javascript function so you can execute them using knockout or Vue.
 
 ## Complex viewmodel supported
 

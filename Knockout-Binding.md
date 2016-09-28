@@ -71,6 +71,11 @@ By default the comand will be called if CanExceute is true on click with element
 ```HTML
 <button data-bind="command: $data.RemoveSkill"></button>
 ```
-By default the comand will be called if CanExceute is true on click with element context as command argument.
+The comand will be called if CanExcecute is true on click with element context as command argument.
 
 
+## Bind to a Command with custom binding on different event:
+```HTML
+<button data-bind="command: $data.RemoveSkill, commandoption: { event:'dblclick'}"></button>
+```
+This will call Execute if CanExecute is true with element context as parameter on button double click.

@@ -2,9 +2,9 @@
 
 To use navigation, you have to use HTMLWindow UserControl  instead of HTMLViewControl.
 
-The main difference between the two is that HTMLWindow exposes an INavigationBuilder interface and implements INavigationSolver.
+The main difference between the two is that HTMLWindow exposes an **_INavigationBuilder_** interface and implements **_INavigationSolver_**.
 
-INavigationBuilder is meant to build the application routing by associating a viewmodel type to a specific HTML file. HTMLWindow exposes the public property INavigationBuilder NavigationBuilder. If the same ViewModel type can be displayed using diferent View you can use the Id string to discrimate the Views.
+**_INavigationBuilder_** is meant to build the application routing by associating a viewmodel type to a specific HTML file. HTMLWindow exposes the public property INavigationBuilder NavigationBuilder. If the same ViewModel type can be displayed using diferent View you can use the Id string to discrimate the Views.
 
 ```C#
 public interface INavigationBuilder
@@ -66,7 +66,7 @@ During this process, it is possible to display javascript animation when one vie
 This possible due to custom hook implmented by both Vue and knockout binding
 
 ## For knockout
-You can use custom binding: onopened and onclose. Ex:
+You can use custom bindings **_onopened_** and **_onclose_**. Ex:
 ```HTML
 <div class="box" data-bind="onopened:OnEnter, onclose:OnClose"></div>
 ```
@@ -75,17 +75,49 @@ where:
 * OnClose is a function receiving as a first argument a callback to be called when the animation is over and as second argument the element that owns the binding. It is very important to always call the callback as the new View will only be displayed after the callback is called.
 
 Ex:
-
-      function OnEnter(element){
-            $(element).addClass("boxanimated");
-      }
+```javascript
+function OnEnter(element){
+    $(element).addClass("boxanimated");
+}
       
-      function OnClose(callback, element){
-            $(element).removeClass("boxanimated");
-            setTimeout(callback, 2000);
-      }
+function OnClose(callback, element){
+    $(element).removeClass("boxanimated");
+    setTimeout(callback, 2000);
+}
+```
 
 Full example can be found in the projects: 
 * [Example.CefGlue.Ko.BasicNavigation](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.CefGlue.Ko.BasicNavigation)
 * [Example.CefGlue.Ko.Navigation](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.CefGlue.Ko.Navigation)
+
+
+## For Vue
+
+Yo can use customand built-in mixins to trigger animations (see [this section](https://github.com/David-Desmaisons/Neutronium/wiki/Vue-Binding#using-built-in-mixin) for more details on Vue mixin in Neutronium)
+
+Once added to Vue instance, **_glueHelper.openMixin_** will triger a call to ViewModel method **_onOpen_** when the view is ready. 
+
+Once added to Vue instance, **_glueHelper.closeMixin_** will triger a call to ViewModel method **_onClose_** when the view is closing. 
+
+Ex:
+```javascript
+var localMixin = {
+        methods: {
+            onOpen: function (callback) {
+                $("#BB").addClass("boxanimated");
+                setTimeout(callback, 2000);
+            },
+            onClose: function (callback) {
+                $("#BB").removeClass("boxanimated");
+                setTimeout(callback, 2000);
+            }
+        },
+    };
+
+    Vue._vmMixin = [localMixin, glueHelper.openMixin, glueHelper.closeMixin];
+```
+
+Full example can be found in the project: 
+* [Example.ChromiumFx.Vue.BasicNavigation](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.ChromiumFx.Vue.Navigation)
+
  

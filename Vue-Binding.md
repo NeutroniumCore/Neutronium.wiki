@@ -80,7 +80,7 @@ This will call Execute with skill as parameter if CanExecute is true on button c
 
 ## Bind to a Command using built-in v-command on specific event:
 ```HTML
-<button v-command.dbclick:"RemoveSkill" commandarg="skill"><\button>
+<button v-command.dblclick:"RemoveSkill" commandarg="skill"><\button>
 ```
 This will call Execute with skill as parameter if CanExecute is true on button double click.
 

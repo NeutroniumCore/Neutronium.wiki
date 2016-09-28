@@ -44,12 +44,12 @@ public class Person: ViewModelBase
 ```
 ## Bind to a property:
 ```HTML
-<span data-bind="text:Name"><\span>
+<span data-bind="text:Name"></span>
 ```
 
 ## Bind to a nested property:
 ```HTML
-<span data-bind="Skill().Name"><\span>
+<span data-bind="Skill().Name"></span>
 ```
 
 ## Bind to a Collection:

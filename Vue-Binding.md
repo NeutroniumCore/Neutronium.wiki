@@ -46,22 +46,22 @@ public class Person: ViewModelBase
 
 ## Bind to a property:
 ```HTML
-<span>{{Name}}<\span>
+<span>{{Name}}</span>
 ```
 
 ## Bind to a nested property:
 ```HTML
-<span>{{Skill.Name}}<\span>
+<span>{{Skill.Name}}</span>
 ```
 
 ## Bind to a Collection:
 ```HTML
-<div v-for:"skill in Skills">{{skill.Name}}<\div>
+<div v-for:"skill in Skills">{{skill.Name}}</div>
 ```
 
 ## Bind to a Command:
 ```HTML
-<button @:click:"RemoveSkill.Execute(skill)"><\button>
+<button @:click:"RemoveSkill.Execute(skill)"></button>
 ```
 
 ## Bind to a Command using built-in v-command:
@@ -73,23 +73,27 @@ This will call Execute with null as parameter if CanExecute is true on button cl
 
 ## Bind to a Command using built-in v-command with argument:
 ```HTML
-<button v-command:"RemoveSkill" commandarg="skill"><\button>
+<button v-command:"RemoveSkill" commandarg="skill"></button>
 ```
 This will call Execute with skill as parameter if CanExecute is true on button click.
 
 
 ## Bind to a Command using built-in v-command on specific event:
 ```HTML
-<button v-command.dblclick:"RemoveSkill" commandarg="skill"><\button>
+<button v-command.dblclick:"RemoveSkill" commandarg="skill"></button>
 ```
 This will call Execute with skill as parameter if CanExecute is true on button double click.
 
 
-## Using Built-in mixin
-Neutronium comes with some built-in plugins to simplify binding.
-They are not registered in the Vue instance, so you have to do this manually. To do so, set Vue._vmMixim to an array of mixins. These mixins will be applyed by Neutronium before creating the Vue instance:
+## Mixins 
+If you need to add mixins to main Vue instance you can set Vue._vmMixim to an array of mixins. These mixins will be applyed by Neutronium before creating the Vue instance:
 
 ```javascript
 Vue._vmMixin =[myBinding, myBinding2];
 ```
+
+### Built-in mixin
+Neutronium comes with some built-in plugins to simplify binding.
+There are disponible as properties of object window.glueHelper.
+
  

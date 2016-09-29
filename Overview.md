@@ -71,7 +71,7 @@ See [Navigation API](https://github.com/David-Desmaisons/Neutronium/wiki/Navigat
 
 
 ## Important Note
-When using [templates](https://visualstudiogallery.msdn.microsoft.com/c7679997-e25b-4a79-a65f-30758fb756d8) all this work is done in boilerplate files, so you do not need to use HTMLEngineFactory API. So you can pull next section.
+When **using [templates](https://visualstudiogallery.msdn.microsoft.com/c7679997-e25b-4a79-a65f-30758fb756d8)** HTMLEngineFactory API are done by boilerplate file. So in this case, **you can pull next section.**
 
 
 ## HTMLEngineFactory

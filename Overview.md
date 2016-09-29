@@ -67,6 +67,13 @@ If true, Neutronium calls set _INavigable_ property _Navigation_ with correspond
 See [Navigation API](https://github.com/David-Desmaisons/Neutronium/wiki/Navigation) to complete description of how to use this compoment.
 
 
+
+
+
+## Important Note
+When using [templates](https://visualstudiogallery.msdn.microsoft.com/c7679997-e25b-4a79-a65f-30758fb756d8) all this work is done in boilerplate files, so you do not need to use HTMLEngineFactory API. So you can pull next section.
+
+
 ## HTMLEngineFactory
 
 At its core Neutronium is abstracted from javascript library and WebBrowser implementation: this is why you can plug Knockout or Vue engine or use different WebBrowsers.
@@ -112,12 +119,6 @@ Ex using ChromiumFx and corresponding ChromiumFxWebBrowserApp :
         }
     }
 ```
-
-
-
-
-## Important Note
-When using [templates](https://visualstudiogallery.msdn.microsoft.com/c7679997-e25b-4a79-a65f-30758fb756d8) all this work is done in boilerplate files, so you do not need to use HTMLEngineFactory API.
  
 
 

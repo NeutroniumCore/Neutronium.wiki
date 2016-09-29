@@ -21,25 +21,35 @@ Neutronium.Core provides binding to these interfaces
 
 
 * **Neutronium.Core.dll**
+
 Core library that exposes abstraction such as WebBrowser and javascript engines and implements binding engine based on these interfaces. 
 Neutronium.Core is UI library agnostic and does not depend on WPF library.
 
 * **Neutronium.WPF.dll**
+
 WPF implementation of UI abstrcation defined by Neutronium.Core.
 
 * **JavascriptFrameworks**
  * **Neutronium.JavascriptFramework.Knockout**
- Knockout implementation of javascript binding
+
+   Knockout implementation of javascript binding
+
  * **Neutronium.JavascriptFramework.Vue**
- Vue implementation of javascript binding
+
+   Vue implementation of javascript binding
 
 * **WebBrowserEngines**
  * **Neutronium.WebBrowserEngine.Awesomium**
- Awesomium implementation of WebBrowser
+
+   Awesomium implementation of WebBrowser
+
  * **Neutronium.WebBrowserEngine.CefGlue**
- CefGlue implementation of WebBrowser
+
+   CefGlue implementation of WebBrowser
+
  * **Neutronium.WebBrowserEngine.ChromiumFx**
- ChromiumFx implementation of WebBrowser
+
+   ChromiumFx implementation of WebBrowser
 
 
 Neutronium architecture is pluggable: as such it is possible for a third party to implement a WebBrowser adapter or a binding with different javascript framework and plug them to Neutronium.

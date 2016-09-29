@@ -92,6 +92,20 @@ If you need to add mixins to main Vue instance you can set Vue._vmMixim to an ar
 Vue._vmMixin =[myBinding, myBinding2];
 ```
 
+For example you can use this hook to add computed properties to your Vm:
+
+```javascript
+var localMixin = {
+        computed: {
+            count: function() {
+                return this.Skills.length;
+            }
+        }
+    };
+
+Vue._vmMixin =[localMixin];
+```
+
 ### Built-in mixin
 Neutronium comes with some built-in plugins to simplify binding.
 There are disponible as properties of object window.glueHelper.

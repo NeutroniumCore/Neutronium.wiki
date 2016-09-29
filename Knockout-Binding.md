@@ -96,3 +96,5 @@ ko.register = function (vm) {
    }, vm);
 }
 ```
+
+### [Debugging](https://github.com/David-Desmaisons/Neutronium/wiki/Debug)

@@ -197,4 +197,4 @@ HTML
 </template>
 ```
 
-### [Debugging](https://github.com/David-Desmaisons/Neutronium/wiki/Debug)
+### [How it works](https://github.com/David-Desmaisons/Neutronium/wiki/How it works)

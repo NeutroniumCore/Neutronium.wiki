@@ -1,3 +1,50 @@
+## Arquitecture
+
+* **Neutronium.MVVMComponents.dll**
+
+Add some abstraction to MVVM interfaces such as:
+
+```C#
+public interface IResultCommand
+{
+    Task<object> Execute(object iargument);
+}
+```
+
+```C#
+public interface ISimpleCommand
+{
+   void Execute(object argument);
+}
+```
+Neutronium.Core provides binding to these interfaces 
+
+
+* **Neutronium.Core.dll**
+Core library that exposes abstraction such as WebBrowser and javascript engines and implements binding engine based on these interfaces. 
+Neutronium.Core is UI library agnostic and does not depend on WPF library.
+
+* **Neutronium.WPF.dll**
+WPF implementation of UI abstrcation defined by Neutronium.Core.
+
+* **JavascriptFrameworks**
+ * **Neutronium.JavascriptFramework.Knockout**
+ Knockout implementation of javascript binding
+ * **Neutronium.JavascriptFramework.Vue**
+ Vue implementation of javascript binding
+
+* **WebBrowserEngines**
+ * **Neutronium.WebBrowserEngine.Awesomium**
+ Awesomium implementation of WebBrowser
+ * **Neutronium.WebBrowserEngine.CefGlue**
+ CefGlue implementation of WebBrowser
+ * **Neutronium.WebBrowserEngine.ChromiumFx**
+ ChromiumFx implementation of WebBrowser
+
+
+Neutronium architecture is pluggable: as such it is possible for a third party to implement a WebBrowser adapter or a binding with different javascript framework and plug them to Neutronium.
+
+## Binding Mechanism
 When creating a binding, Neutronium uses reflection to create a network of glue objects that map the viewmodel and create javascript object corresponding to the viewmodel.
 
 Then the root javascript object is transformed by javascript framework adapter that:

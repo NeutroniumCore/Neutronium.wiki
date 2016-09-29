@@ -26,7 +26,7 @@ Use **HTMLViewControl** if you have one HTML view and a DataContext.
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:wpf="clr-namespace:Neutronium.WPF;assembly=Neutronium.WPF"
-        x:Class="Example.ChromiumFX.Vue.UI.MainWindow"
+        x:Class="Example.Awesomium.Vue.UI.MainWindow"
         Height="350" Width="525">
     <Grid>
        <wpf:HTMLViewControl  HTMLEngine="Awesomium"  IsDebug="True" RelativeSource="src\index.html"/>

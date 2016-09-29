@@ -197,4 +197,4 @@ HTML
 </template>
 ```
 
-### [How it works](https://github.com/David-Desmaisons/Neutronium/wiki/How it works)
+###[Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Binding in Depth)

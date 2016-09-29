@@ -80,3 +80,19 @@ The comand will be called if CanExcecute is true on click with element context a
 </button>
 ```
 This will call Execute if CanExecute is true with element context as parameter on button double click.
+
+## Special Hook
+
+It is possible to create a register method on the global ko object.
+This method should take one argument which is the ViewModel.
+It will called before calling ko.applyBindings, so it can be used to register computed properties.
+
+Example:
+
+```javascript
+ko.register = function (vm) {
+   vm.count = ko.computed( function() {
+       return this.Skills().length;
+   }, vm);
+}
+```

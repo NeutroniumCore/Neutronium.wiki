@@ -29,8 +29,8 @@ Use **HTMLViewControl** if you have one HTML view and a DataContext.
         x:Class="Example.ChromiumFX.Vue.UI.MainWindow"
         Height="350" Width="525">
     <Grid>
-        <wpf:HTMLViewControl  HTMLEngine="Awesomium"  IsDebug="True" RelativeSource="src\index.html"/>
-    < /Grid>
+       <wpf:HTMLViewControl  HTMLEngine="Awesomium"  IsDebug="True" RelativeSource="src\index.html"/>
+    </Grid>
 </Window>
 ```
 

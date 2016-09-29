@@ -28,9 +28,9 @@
 
 
 Full working examples are provided in the Neutronium examples folder. See projects:
-* Example.ChromiumFX.Vue.UI
-* Example.ChromiumFX.Ko.UI
-* Example.CefGlue.Ko.SelectedItems
-* Example.ChromiumFX.Vue.Collection
+* [Example.ChromiumFX.Vue.UI](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.ChromiumFX.Vue.UI)
+* [Example.ChromiumFX.Ko.UI](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.ChromiumFX.Ko.UI)
+* [Example.CefGlue.Ko.SelectedItems](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.CefGlue.Ko.SelectedItems)
+* [Example.ChromiumFX.Vue.Collection](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.ChromiumFX.Vue.Collection)
 
 

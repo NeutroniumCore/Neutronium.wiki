@@ -16,7 +16,7 @@ In debug mode, 3 buttons will be displayed:
 ![InspectVM](https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/DebugInspectVM.png)
 
 * For Vue.js
-The chrome debug tool is opened in the HTML window
+The [vue chrome debug tool](https://github.com/vuejs/vue-devtools) is opened in the HTML window
 * For Knockout
 An adaption of [knockout-view] a debug tool displaying ViewModel is used(https://github.com/jmeas/knockout-view)
 

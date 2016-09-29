@@ -133,3 +133,53 @@ HTML
 ```HTML
 <img height="50" width="50" :src="enumImage(genre)">
 ```
+
+* **glueHelper.commandMixin**
+This directive can be used to create component based on command.
+It defines two props comand and arg:
+
+```javascript
+command:{
+    type: Object,
+    default: null
+},
+arg: {
+    type: Object,
+    default: null
+}
+```
+
+Define self-explanatory method : **execute**
+
+and self-explanatory computed: **canExecute**
+
+
+If you implement **beforeCommand** method, it will be called before the command Execute 
+
+Here is an example of usage:
+
+javascript:
+```javascript
+Vue.component('commandbutton', {
+    mixins: [glueHelper.commandMixin],
+        methods:{
+            beforeCommand: function(){
+                alert('add skill');
+            }
+        },
+        props: {
+            msg: String
+        },
+        template: "#commandbuttontemplate"
+})
+```
+
+HTML
+```HTML
+<template id="commandbuttontemplate">
+    <div class="button" :class="{ 'on': canExecute, 'off' :!canExecute }" @dblclick="execute">
+        {{msg}}
+    </div>
+</template>
+```
+

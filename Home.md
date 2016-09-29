@@ -59,4 +59,4 @@ Please see [Knockout](https://github.com/David-Desmaisons/Neutronium/wiki/Knocko
 
 Folder example of the Neutronium solution contains application examples.
 
-### [Vue Overview](https://github.com/David-Desmaisons/Neutronium/wiki/Overview)
+### [Overview](https://github.com/David-Desmaisons/Neutronium/wiki/Overview)

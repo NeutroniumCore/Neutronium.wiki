@@ -6,7 +6,7 @@ Neutronium exposes two WPF UserControls: **HTMLViewControl** and **HTMLWindow** 
 * **IsDebug** property allows use of [debug tools](https://github.com/David-Desmaisons/Neutronium/wiki/Debug), use false in production mode.
 
 * **HTMLEngine**:
-The name of the WebBrowser to be used in this view. If only one WebBrowser is registered (which should be the case normally), you don´t need to set-up this value. See [HTMLEngineFactory section](https://github.com/David-Desmaisons/Neutronium/wiki/_new#htmlenginefactory) for more details.
+The name of the WebBrowser to be used in this view. If only one WebBrowser is registered (which should be the case normally), you don´t need to set-up this value. See [HTMLEngineFactory section](#htmlenginefactory) for more details.
 Current Options: Awesomium, Cef.Glue, ChromiumFx
 
 

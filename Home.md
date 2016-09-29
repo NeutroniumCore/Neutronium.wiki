@@ -63,13 +63,4 @@ Folder example of the Neutronium solution contains application examples.
 
 ### [knockout Binding](https://github.com/David-Desmaisons/Neutronium/wiki/Knockout Binding )
 
-### [Debugging](https://github.com/David-Desmaisons/Neutronium/wiki/Debug)
-
-### [Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Binding in Depth)
-
-### [Navigation API](https://github.com/David-Desmaisons/Neutronium/wiki/Navigation)
-
-### [How it works](https://github.com/David-Desmaisons/Neutronium/wiki/How-it-works)
-
-
-         
+### [Debugging](https://github.com/David-Desmaisons/Neutronium/wiki/Debug)         

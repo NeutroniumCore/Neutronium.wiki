@@ -96,4 +96,40 @@ Vue._vmMixin =[myBinding, myBinding2];
 Neutronium comes with some built-in plugins to simplify binding.
 There are disponible as properties of object window.glueHelper.
 
- 
+* **glueHelper.enumMixin**
+
+This mixin allows to easily create image binding for enum.
+
+Given the enum:
+```C#
+public enum Genre
+{
+   Male,
+   Female
+}
+```
+
+You need to add to the VM a property named enumImages that properties will match the enum values.
+Ex:
+
+```javascript
+var localMixin = {
+    data: {
+        enumImages: {
+           Genre: {
+               Male: "images/male.png",
+               Female: "images/female.png"
+           }
+        }
+   }
+};
+
+//Register enumMixin and localMixin
+Vue._vmMixin = [localMixin, glueHelper.enumMixin];
+```
+
+Then you can use the **enumImage **method that **glueHelper.enumMixin** will add to the vue instance:
+HTML
+```HTML
+<img height="50" width="50" :src="enumImage(genre)">
+```

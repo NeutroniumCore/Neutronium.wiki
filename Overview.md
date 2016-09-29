@@ -11,7 +11,7 @@ Current Options: Awesomium, Cef.Glue, ChromiumFx
 
 
 * **JavascriptUIEngine**:
-The name of the javascript framework to be used in this view. If only one JavascriptUIEngine is registered, you don´t need to set-up this value. See [HTMLEngineFactory section](https://github.com/David-Desmaisons/Neutronium/wiki/_new#htmlenginefactory) for more details.
+The name of the javascript framework to be used in this view. If only one JavascriptUIEngine is registered, you don´t need to set-up this value. See [HTMLEngineFactory section](#htmlenginefactory) for more details.
 Current Options: VueInjector, KnockoutInjector
 
 * **IDisposable**

@@ -1,5 +1,8 @@
 See complete example at: [Example.ChromiumFX.Ko.UI](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.ChromiumFX.Ko.UI)
 
+Knockout binding is provided by the ```Neutronium.JavascriptFramework.Knockout``` assembly that exposes the injector:<br>
+```KnockoutFrameworkManager```   registered name **KnockoutInjector**<br>
+
 Given the following ViewModel:
 
 ```C#

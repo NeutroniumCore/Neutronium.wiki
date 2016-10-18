@@ -1,5 +1,10 @@
 See Complete Example: [Example.ChromiumFX.Vue.UI](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.ChromiumFX.Vue.UI)
 
+
+Vue binding is provided by the ```Neutronium.JavascriptFramework.Vue``` assembly that exposes the following injectors:<br>
+**For Vue.js 1.0**: ```VueSessionInjector```   registered name **VueInjector**<br>
+**For Vue.js 2.0**: ```VueSessionInjectorV2``` registered name **VueInjectorV2**<br>
+
 Given the following ViewModel:
 
 ```C#

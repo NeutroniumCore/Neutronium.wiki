@@ -147,7 +147,7 @@ var localMixin = {
 Vue._vmMixin = [localMixin, glueHelper.enumMixin];
 ```
 
-Then you can use the **enumImage **method that **glueHelper.enumMixin** will add to the vue instance:
+Then you can use the **enumImage** method that **glueHelper.enumMixin** will add to the vue instance:
 HTML
 ```HTML
 <img height="50" width="50" :src="enumImage(genre)">

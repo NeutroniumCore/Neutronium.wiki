@@ -1,3 +1,14 @@
+##Important:
+
+Vue binding will be automatically applyed inside an HTML element with the main id.<br>
+So all HTML depending on vue should be wrapped inside a main div:
+
+```HTML
+<div id="main">
+   <!-- Your vue logic here -->
+</div>
+```
+
 See Complete Example: [Example.ChromiumFX.Vue.UI](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.ChromiumFX.Vue.UI)
 
 

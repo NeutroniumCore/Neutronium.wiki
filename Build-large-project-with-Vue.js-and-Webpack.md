@@ -23,5 +23,79 @@ $ npm install
 $ npm run dev
 ```
 
+
+##npm scripts
+
+```bash
+npm run dev
+```
+Debug your view in the browser. MainView model data are provided by json file: data\data.json
+
+```bash
+npm run build
+```
+Generate files ready to be used in Neutronium in the dist folder: you have to reference these files (Content/Copy Always) in visual studio.
+
+
+##Step by step installation
+1. Open folder where you want to install the view from VS<br>
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_01.png" height="550px">
+2. Install template
+``` bash
+$ vue init David-Desmaisons/neutronium-vue about
+```
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_02.png" height="550px">
+3. npm install
+``` bash
+$ cd about
+$ npm install
+```
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_03.png" height="550px">
+4. Begin developping the view using hot-reload (you may use atom or sublime to edit js files)
+``` bash
+$ npm run dev
+```
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_05.png" height="500px"><br>
+5. Once the view is ready build the files
+``` bash
+$ npm run build
+```
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_06.png" height="550px">
+6. Include the files in VD
+* Click show all files<br>
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_07.png" height="550px"><br>
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_08.png" height="550px">
+* Include the files in project<br>
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_09.png" height="550px"><br>
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_10.png" height="550px">
+* Set Properties on dist files: Content/Copy Always<br>
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_11.png" height="550px">
+7. Run C# application
+<img src="https://github.com/David-Desmaisons/Neutronium/blob/master/Documentation/webpack_12.png" height="550px">
+
+
+##Folder organization
+
+``` bash
++root
++-data
++-dist
++-src
+ +-assets
+ +-components
+ +App.vue
+ +entry.js
+ +main.js
++index.hml
+``` 
+
+Data: contains the data.json which is the viewmodel data used during developement in the browser.
+Dist: contains generated files to be used in Neutronium
+src: contains assets (folder assets), vue components (folder components), main component: App.vue.
+You should not edit entry.js nor main,js which are bolierplate files needed for the built.
+Both index.html files (fromm root and dist) should not be edited for the same reason.
+
+
+
 ###[Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Binding in Depth)
 

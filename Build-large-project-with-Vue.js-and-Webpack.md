@@ -65,7 +65,7 @@ $ npm run build
 * Click show all files<br>
 <img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_07.png" height="250px"><br>
 <img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_08.png" height="550px">
-* Include the files in project<br>
+* Include the files in project: DO NOT INCLUDE files under node_modules<br>
 <img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_09.png" height="550px"><br>
 <img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_10.png" height="550px">
 * Set Properties on dist files: Content/Copy Always<br>

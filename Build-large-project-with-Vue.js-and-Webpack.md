@@ -8,7 +8,7 @@ Neutronium provides a vue-cli template [neutronium-vue](https://github.com/David
 * Use Webpack build to generate all files you need to refence in Neutronium
 
 
-To install neutronium  vue template use (vue-cli)[https://github.com/vuejs/vue-cli]
+To install neutronium  vue template use [vue-cli](https://github.com/vuejs/vue-cli)
 If not installed, install first vue-cli:
 
 ``` bash
@@ -63,13 +63,13 @@ $ npm run build
 <img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_06.png" height="550px">
 6. Include the files in VD
 * Click show all files<br>
-<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_07.png" height="550px"><br>
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_07.png" height="250px"><br>
 <img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_08.png" height="550px">
 * Include the files in project<br>
 <img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_09.png" height="550px"><br>
 <img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_10.png" height="550px">
 * Set Properties on dist files: Content/Copy Always<br>
-<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_11.png" height="550px">
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_11.png" height="550px"><br>
 7. Run C# application
 <img src="https://github.com/David-Desmaisons/Neutronium/blob/master/Documentation/webpack_12.png" height="550px">
 
@@ -94,6 +94,14 @@ Dist: contains generated files to be used in Neutronium
 src: contains assets (folder assets), vue components (folder components), main component: App.vue.
 You should not edit entry.js nor main,js which are bolierplate files needed for the built.
 Both index.html files (fromm root and dist) should not be edited for the same reason.
+
+##Main file:
+
+App.Vue represent the main entry of the vue application, its prop ``mainViewModel``` represent the C# viewModel
+
+##Tips:
+
+You can generate a Json from viewModel captured in a Neutronium debug session and use it as data.json in order to create the view with a realistic ViewModel. 
 
 
 

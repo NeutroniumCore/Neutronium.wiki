@@ -55,7 +55,7 @@ $ npm install
 ``` bash
 $ npm run dev
 ```
-<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_05.png" height="500px"><br>
+<img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_05.png"><br>
 5. Once the view is ready build the files
 ``` bash
 $ npm run build
@@ -71,22 +71,21 @@ $ npm run build
 * Set Properties on dist files: Content/Copy Always<br>
 <img src="https://raw.githubusercontent.com/David-Desmaisons/Neutronium/master/Documentation/webpack_11.png" height="550px"><br>
 7. Run C# application
-<img src="https://github.com/David-Desmaisons/Neutronium/blob/master/Documentation/webpack_12.png" height="550px">
+<img src="https://github.com/David-Desmaisons/Neutronium/blob/master/Documentation/webpack_12.png" >
 
 
 ##Folder organization
 
 ``` bash
-+root
-+-data
-+-dist
-+-src
- +-assets
- +-components
- +App.vue
- +entry.js
- +main.js
-+index.hml
+├── data
+├── dist
+├── src
+│   ├── asset
+│   ├── components
+│   ├── App.vue
+│   ├── entry.js
+│   └── main.js
+├── index.hml
 ``` 
 
 Data: contains the data.json which is the viewmodel data used during developement in the browser.

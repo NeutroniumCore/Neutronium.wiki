@@ -27,6 +27,10 @@
 -One to one object mapping (that is if you have a same object referenced n times in your C# ViewModel, it will be mapped only one time and reference n times in the javascript session).
 
 
+## Import
+Only public property are mapped during binding. So it may be a good idea to use internal for property that have no effect on the view, as it may improve binding performance.
+
+
 Full working examples are provided in the Neutronium examples folder. See projects:
 * [Example.ChromiumFX.Vue.UI](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.ChromiumFX.Vue.UI)
 * [Example.ChromiumFX.Ko.UI](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.ChromiumFX.Ko.UI)

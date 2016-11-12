@@ -213,4 +213,4 @@ HTML
 </template>
 ```
 
-###[Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Binding in Depth)
+###[Build large project with Vue.js and Webpack](https://github.com/David-Desmaisons/Neutronium/wiki/Build-large-project-with-Vue.js-and-Webpack)

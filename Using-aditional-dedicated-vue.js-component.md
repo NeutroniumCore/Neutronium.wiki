@@ -1,6 +1,7 @@
-#Additional vue.js component
+#Additional vue.js components
 
 When using Vue.js you may use optional component that are designed to improve productivity.<br>
+These component are available via npm.<br>
 This list may grow over time:
 
 ## neutronium-main-window 
@@ -11,3 +12,4 @@ This list may grow over time:
    Provide a reusable mixin to build command component.<br>
    See [neutronium-vue-command-mixin](https://github.com/David-Desmaisons/neutronium-vue-command-mixin) for more.
 
+###[Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Binding in Depth)

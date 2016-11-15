@@ -104,5 +104,5 @@ You can generate a Json from viewModel captured in a Neutronium debug session an
 
 
 
-###[Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Binding in Depth)
+###[Additional vue.js components](https://github.com/David-Desmaisons/Neutronium/wiki/Using-aditional-dedicated-vue.js-component)
 

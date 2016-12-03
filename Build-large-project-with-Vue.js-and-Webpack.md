@@ -17,7 +17,7 @@ $ npm install -g vue-cli
 
 Then in the view folder create your project 
 ``` bash
-$ vue init David-Desmaisons/neutronium-vue view1
+$ vue init NeutroniumCore/neutronium-vue view1
 $ cd view1
 $ npm install
 $ npm run dev

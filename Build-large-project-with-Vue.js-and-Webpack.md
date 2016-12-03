@@ -1,6 +1,6 @@
 #Vue cli template
 
-Neutronium provides a vue-cli template [neutronium-vue](https://github.com/David-Desmaisons/neutronium-vue) that provides many advantages to develop large project with Neutronium vue:
+Neutronium provides a vue-cli template [neutronium-vue](https://github.com/NeutroniumCore/neutronium-vue) that provides many advantages to develop large project with Neutronium vue:
 * During development use web-pack-dev-server and chrome to cretae the UI
 * Use ES6, sass, less...
 * Decompose your project in maintanable vue files during development

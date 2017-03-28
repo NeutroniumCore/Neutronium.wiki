@@ -12,4 +12,4 @@ This list may grow over time:
    Provide a reusable mixin to build command component.<br>
    See [neutronium-vue-command-mixin](https://github.com/David-Desmaisons/neutronium-vue-command-mixin) for more.
 
-###[Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Binding in Depth)
+### [Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Binding in Depth)

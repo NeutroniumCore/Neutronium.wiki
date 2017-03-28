@@ -74,7 +74,7 @@ $ npm run build
 <img src="https://github.com/David-Desmaisons/Neutronium/blob/master/Documentation/webpack_12.png" >
 
 
-##Folder organization
+## Folder organization
 
 ``` bash
 ├── data
@@ -94,15 +94,15 @@ src: contains assets (folder assets), vue components (folder components), main c
 You should not edit entry.js nor main,js which are bolierplate files needed for the built.
 Both index.html files (fromm root and dist) should not be edited for the same reason.
 
-##Main file:
+## Main file:
 
 App.Vue represent the main entry of the vue application, its prop ``mainViewModel``` represent the C# viewModel
 
-##Tips:
+## Tips:
 
 You can generate a Json from viewModel captured in a Neutronium debug session and use it as data.json in order to create the view with a realistic ViewModel. 
 
 
 
-###[Additional vue.js components](https://github.com/David-Desmaisons/Neutronium/wiki/Using-aditional-dedicated-vue.js-component)
+### [Additional vue.js components](https://github.com/David-Desmaisons/Neutronium/wiki/Using-aditional-dedicated-vue.js-component)
 

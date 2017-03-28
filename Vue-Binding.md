@@ -1,4 +1,4 @@
-##Important:
+## Important:
 
 Vue binding will be automatically applyed inside an HTML element with the main id.<br>
 So all HTML depending on vue should be wrapped inside a main div:
@@ -213,4 +213,4 @@ HTML
 </template>
 ```
 
-###[Build large project with Vue.js and Webpack](https://github.com/David-Desmaisons/Neutronium/wiki/Build-large-project-with-Vue.js-and-Webpack)
+### [Build large project with Vue.js and Webpack](https://github.com/David-Desmaisons/Neutronium/wiki/Build-large-project-with-Vue.js-and-Webpack)

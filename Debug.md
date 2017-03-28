@@ -85,4 +85,4 @@ HTMLEngineFactory.Engine.WebSessionLogger = myLogger;
 
 ```
 
-### [Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Binding in Depth)
+### [Binding in Depth](https://github.com/David-Desmaisons/Neutronium/wiki/Binding-in-Depth)

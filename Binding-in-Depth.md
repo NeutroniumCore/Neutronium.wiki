@@ -37,4 +37,4 @@ Full working examples are provided in the Neutronium examples folder. See projec
 * [Example.CefGlue.Ko.SelectedItems](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.CefGlue.Ko.SelectedItems)
 * [Example.ChromiumFX.Vue.Collection](https://github.com/David-Desmaisons/Neutronium/tree/master/Examples/Example.ChromiumFX.Vue.Collection)
 
-### [How it works](https://github.com/David-Desmaisons/Neutronium/wiki/How it works)
+### [How it works](https://github.com/David-Desmaisons/Neutronium/wiki/How%20it20works)
